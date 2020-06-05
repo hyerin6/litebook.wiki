@@ -1,6 +1,8 @@
 ### MySQL       
 
-DB를 import 하기 위해 생성한 sql 파일은 프로젝트에서 확인      
+DB를 import 하기 위해 생성한 sql 파일은 프로젝트에서 확인        
+
+ERD 는 draw.io 를 사용하여 만들었습니다.     
 
 - 2020.04.04       
 처음 `User` 관리 기능을 구현할 때의 DB는 다음과 같다.        
@@ -26,6 +28,7 @@ User의 프로필 사진 기능과 글쓰기 기능(Post)을 80% 정도 구현�
 
 - 2020.05.29        
 <img width="588" alt="스크린샷 2020-05-29 오후 10 54 19" src="https://user-images.githubusercontent.com/33855307/83267696-8fd42980-a1ff-11ea-93c1-3672b3565c80.png">     
+<br/>    
 
 구독 기능을 추가하면서 `follow` 테이블을 생성했다.   
 `follower_id` 는 구독하는 사람의 user id 이고, `following_id` 는 구독되는 사람의 user id 이다.       
