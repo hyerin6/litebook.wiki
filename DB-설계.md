@@ -33,4 +33,15 @@ User의 프로필 사진 기능과 글쓰기 기능(Post)을 80% 정도 구현�
 구독 기능을 추가하면서 `follow` 테이블을 생성했다.   
 `follower_id` 는 구독하는 사람의 user id 이고, `following_id` 는 구독되는 사람의 user id 이다.       
 
-<br/> <br/>          
+<br/> <br/>            
+
+
+- 2020.07.02       
+
+![스크린샷 2020-07-02 오후 11 38 15](https://user-images.githubusercontent.com/33855307/86374234-4de74900-bcbf-11ea-8982-b55ed8bde783.png)      
+<br/>     
+
+
+좋아요 기능을 위해 `Likes` 테이블을 추가하고    
+`User` 테이블에 사용자별로 좋아요 수를 저장하기 위해 `likeCnt` 컬럼을 추가했다.   
+      
